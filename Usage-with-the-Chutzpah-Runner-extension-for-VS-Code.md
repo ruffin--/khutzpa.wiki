@@ -1,6 +1,18 @@
-## Usage with [Chutzpah Runner for VS Code](https://marketplace.visualstudio.com/items?itemName=dfrencham.chutzpahrunner)
+The idea here with `/openInBrowser` and `/coverage` is that you can use khutzpa as a drop-in replacement for Chutzpah.exe with the [Chutzpah Runner extension for VSCode](https://marketplace.visualstudio.com/items?itemName=dfrencham.chutzpahrunner), and khutzpa will digest the same Chutzpah.json configuration files that you had in your project already.
+
+For instance, once set up as described, above, the [Chutzpah Runner extension](https://marketplace.visualstudio.com/items?itemName=dfrencham.chutzpahrunner) might send a command that looks like this:
+
+`khutzpa /usr/local/lib/node_modules/khutzpa/tests/fakeSite/ /engine chrome /browserArgs --disable-web-security --user-data-dir=/Users/yourName/ChromeDevSession /openInBrowser /trace /debug`
+
+khutzpa doesn't support all of those options, but will translate that call and do what's intended by this command, essentially:
+
+`khutzpa /usr/local/lib/node_modules/khutzpa/tests/fakeSite/ /openInBrowser`
+
+(Aka, "Heads up! Many of the options the Runner sends aren't currently supported and are ignored by khutzpa." Note also that tests run are not currently limited to those in that child directory; all tests matching the Chutzpah.json may also be run.)
 
 **WARNING:** There's no threading right now. Things might freeze for a while, especially for larger test suites.
+
+---
 
 ### [Chutzpah Runner](https://marketplace.visualstudio.com/items?itemName=dfrencham.chutzpahrunner) with macOS
 
