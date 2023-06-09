@@ -379,7 +379,7 @@ Let's try 80%, however.
 
 
 ```
-"CodeCoverageSuccessPercentage": 20
+"CodeCoverageSuccessPercentage": 80
 ```
 
 Now the suite fails.
