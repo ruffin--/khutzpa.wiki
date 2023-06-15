@@ -301,7 +301,60 @@ Lines        : 86.36% ( 19/22 )
 
 Those are pretty good numbers. Let's drill into the report to find out what it found.
 
-<div  ><table  ><thead ><tr ><th data-col="file" data-fmt="html" data-html="true"  >File<span  ></span></th><th data-col="pic" data-type="number" data-fmt="html" data-html="true"  ><span  ></span></th><th data-col="statements" data-type="number" data-fmt="pct"  >Statements<span  ></span></th><th data-col="statements_raw" data-type="number" data-fmt="html"  ><span  ></span></th><th data-col="branches" data-type="number" data-fmt="pct"  >Branches<span  ></span></th><th data-col="branches_raw" data-type="number" data-fmt="html"  ><span  ></span></th><th data-col="functions" data-type="number" data-fmt="pct"  >Functions<span  ></span></th><th data-col="functions_raw" data-type="number" data-fmt="html"  ><span  ></span></th><th data-col="lines" data-type="number" data-fmt="pct"  >Lines<span  ></span></th><th data-col="lines_raw" data-type="number" data-fmt="html"  ><span  ></span></th></tr></thead><tbody ><tr ><td  data-value="add2.js" ><a href="add2.js.html" >add2.js</a></td><td data-value="100"  ><div  ><div  ></div><div  ></div></div></td><td data-value="100"  >100%</td><td data-value="6"  >6/6</td><td data-value="62.5"  >62.5%</td><td data-value="8"  >5/8</td><td data-value="100"  >100%</td><td data-value="2"  >2/2</td><td data-value="100"  >100%</td><td data-value="6"  >6/6</td></tr><tr ><td  data-value="add2.misplaced_in_source.test.js" ><a href="add2.misplaced_in_source.test.js.html" >add2.misplaced_in_source.test.js</a></td><td data-value="100"  ><div  ><div  ></div><div  ></div></div></td><td data-value="100"  >100%</td><td data-value="6"  >6/6</td><td data-value="100"  >100%</td><td data-value="0"  >0/0</td><td data-value="100"  >100%</td><td data-value="3"  >3/3</td><td data-value="100"  >100%</td><td data-value="6"  >6/6</td></tr><tr ><td  data-value="double.js" ><a href="double.js.html" >double.js</a></td><td data-value="100"  ><div  ><div  ></div><div  ></div></div></td><td data-value="100"  >100%</td><td data-value="3"  >3/3</td><td data-value="100"  >100%</td><td data-value="4"  >4/4</td><td data-value="100"  >100%</td><td data-value="1"  >1/1</td><td data-value="100"  >100%</td><td data-value="3"  >3/3</td></tr></tbody></table></div>
+<table>
+<thead>
+  <tr>
+    <th data-col="file" data-fmt="html" data-html="true">File<span></span></th>
+    <th data-col="statements" data-type="number" data-fmt="pct">Statements<span></span></th>
+    <th data-col="statements_raw" data-type="number" data-fmt="html"><span></span><br>
+    </th>
+    <th data-col="branches" data-type="number" data-fmt="pct">Branches<span></span></th>
+    <th data-col="branches_raw" data-type="number" data-fmt="html"><span></span><br>
+    </th>
+    <th data-col="functions" data-type="number" data-fmt="pct">Functions<span></span></th>
+    <th data-col="functions_raw" data-type="number" data-fmt="html"><span></span><br>
+    </th>
+    <th data-col="lines" data-type="number" data-fmt="pct">Lines<span></span></th>
+    <th data-col="lines_raw" data-type="number" data-fmt="html"><span></span><br>
+    </th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td data-value="add2.js">add2.js</td>
+    <td data-value="100">100%</td>
+    <td data-value="6">6/6</td>
+    <td data-value="62.5">62.5%</td>
+    <td data-value="8">5/8</td>
+    <td data-value="100">100%</td>
+    <td data-value="2">2/2</td>
+    <td data-value="100">100%</td>
+    <td data-value="6">6/6</td>
+  </tr>
+  <tr>
+    <td data-value="add2.misplaced_in_source.test.js">add2.misplaced_in_source.test.js</td>
+    <td data-value="100">100%</td>
+    <td data-value="6">6/6</td>
+    <td data-value="100">100%</td>
+    <td data-value="0">0/0</td>
+    <td data-value="100">100%</td>
+    <td data-value="3">3/3</td>
+    <td data-value="100">100%</td>
+    <td data-value="6">6/6</td>
+  </tr>
+  <tr>
+    <td data-value="double.js">double.js</td>
+    <td data-value="100">100%</td>
+    <td data-value="3">3/3</td>
+    <td data-value="100">100%</td>
+    <td data-value="4">4/4</td>
+    <td data-value="100">100%</td>
+    <td data-value="1">1/1</td>
+    <td data-value="100">100%</td>
+    <td data-value="3">3/3</td>
+  </tr>
+</tbody>
+</table>
 
 Interestingly, our .test.js file *seems to be completely tested!* I think that's because, during a test, every line in the test file was run. 😕🤔
 
@@ -326,7 +379,51 @@ Lines        : 81.25% ( 13/16 )
 
 Let's find out why.
 
-<div  ><table  ><thead ><tr ><th data-col="file" data-fmt="html" data-html="true"  >File<span  ></span></th><th data-col="pic" data-type="number" data-fmt="html" data-html="true"  ><span  ></span></th><th data-col="statements" data-type="number" data-fmt="pct"  >Statements<span  ></span></th><th data-col="statements_raw" data-type="number" data-fmt="html"  ><span  ></span></th><th data-col="branches" data-type="number" data-fmt="pct"  >Branches<span  ></span></th><th data-col="branches_raw" data-type="number" data-fmt="html"  ><span  ></span></th><th data-col="functions" data-type="number" data-fmt="pct"  >Functions<span  ></span></th><th data-col="functions_raw" data-type="number" data-fmt="html"  ><span  ></span></th><th data-col="lines" data-type="number" data-fmt="pct"  >Lines<span  ></span></th><th data-col="lines_raw" data-type="number" data-fmt="html"  ><span  ></span></th></tr></thead><tbody ><tr ><td  data-value="add2.js" ><a href="add2.js.html" >add2.js</a></td><td data-value="100"  ><div  ><div  ></div><div  ></div></div></td><td data-value="100"  >100%</td><td data-value="6"  >6/6</td><td data-value="62.5"  >62.5%</td><td data-value="8"  >5/8</td><td data-value="100"  >100%</td><td data-value="2"  >2/2</td><td data-value="100"  >100%</td><td data-value="6"  >6/6</td></tr><tr ><td  data-value="double.js" ><a href="double.js.html" >double.js</a></td><td data-value="100"  ><div  ><div  ></div><div  ></div></div></td><td data-value="100"  >100%</td><td data-value="3"  >3/3</td><td data-value="100"  >100%</td><td data-value="4"  >4/4</td><td data-value="100"  >100%</td><td data-value="1"  >1/1</td><td data-value="100"  >100%</td><td data-value="3"  >3/3</td></tr></tbody></table></div>
+<table>
+  <thead>
+    <tr>
+      <th data-col="file" data-fmt="html" data-html="true">File<span></span></th>
+      <th data-col="statements" data-type="number" data-fmt="pct">Statements<span></span></th>
+      <th data-col="statements_raw" data-type="number" data-fmt="html"><span></span><br>
+      </th>
+      <th data-col="branches" data-type="number" data-fmt="pct">Branches<span></span></th>
+      <th data-col="branches_raw" data-type="number" data-fmt="html"><span></span><br>
+      </th>
+      <th data-col="functions" data-type="number" data-fmt="pct">Functions<span></span></th>
+      <th data-col="functions_raw" data-type="number" data-fmt="html"><span></span><br>
+      </th>
+      <th data-col="lines" data-type="number" data-fmt="pct">Lines<span></span></th>
+      <th data-col="lines_raw" data-type="number" data-fmt="html"><span></span><br>
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td data-value="add2.js"><a href="add2.js.html">add2.js</a></td>
+      <td data-value="100">100%</td>
+      <td data-value="6">6/6</td>
+      <td data-value="62.5">62.5%</td>
+      <td data-value="8">5/8</td>
+      <td data-value="100">100%</td>
+      <td data-value="2">2/2</td>
+      <td data-value="100">100%</td>
+      <td data-value="6">6/6</td>
+    </tr>
+    <tr>
+      <td data-value="double.js"><a href="double.js.html">double.js</a></td>
+      <td data-value="100">100%</td>
+      <td data-value="3">3/3</td>
+      <td data-value="100">100%</td>
+      <td data-value="4">4/4</td>
+      <td data-value="100">100%</td>
+      <td data-value="1">1/1</td>
+      <td data-value="100">100%</td>
+      <td data-value="3">3/3</td>
+    </tr>
+  </tbody>
+</table>
+
+
 
 Sure enough, we lost our coverage credit for the test file, but that's only fair.
 
