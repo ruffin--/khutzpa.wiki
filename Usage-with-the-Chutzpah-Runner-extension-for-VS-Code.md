@@ -72,8 +72,8 @@ Very similar to macOS with a few tweaks. Here are the steps.
 
 1. First you need to install the [Chutzpah Runner](https://marketplace.visualstudio.com/items?itemName=dfrencham.chutzpahrunner) extension in VS Code if you haven't.
 2. If you haven't installed khutzpa globally, do that with `npm install khutzpa -g`
-3. Open VS Code. Hit `Cmd-,` (so literally "Command and comma keys at the same time") to open your preferences. 
-4. Hit `Command-F` and search for `Chutzpah`.
+3. Open VS Code. Hit `Ctrl-,` (so literally "Control and comma keys at the same time") to open your preferences. 
+4. Hit `Ctrl-F` and search for `Chutzpah`.
 5. We need to set up a command in the `Chutzpahrunner: Exe Path` section of in Chutzpah Runner's settings (see [picture](./docs/macOsExePath.png) in macOS section, but enter the value discussed here).
     * We have two choices:
         1. Enter the path to the khutzpa npm installation and change the path to match your user name
